@@ -33,7 +33,7 @@ pipeline {
         }
         stage('deploy') {
             steps {
-                echo "my code is deployed"
+                echo "my code is deployed."
             }
         }
     }
